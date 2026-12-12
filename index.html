@@ -31,8 +31,8 @@ nav a.btn{padding:10px 20px;font-size:13px}
 .hero p{color:var(--mute);font-size:17px;max-width:470px}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
 .art{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 40%,#fff8e6,#f3e3bd 70%);border:1px solid var(--line);display:grid;place-items:center;position:relative}
-.art svg{width:74%}
-.art .tag{position:absolute;bottom:6%;left:50%;transform:translateX(-50%);background:var(--green);color:#f2e7c9;border-radius:50px;padding:10px 22px;font-size:13px;white-space:nowrap}
+.art{overflow:hidden;background:#f3e3bd}.art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:48% 50%;transform:scale(1.04);transform-origin:50% 50%}
+.art .tag{z-index:2;position:absolute;bottom:6%;left:50%;transform:translateX(-50%);background:var(--green);color:#f2e7c9;border-radius:50px;padding:10px 22px;font-size:13px;white-space:nowrap}
 .proof{background:var(--green);color:#f2e7c9}
 .proof div{max-width:1120px;margin:0 auto;padding:30px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;text-align:center}
 .proof b{font:600 32px Fraunces,serif;color:var(--gold2);display:block;line-height:1.1}
@@ -87,7 +87,7 @@ footer{max-width:1120px;margin:80px auto 0;padding:30px 24px 50px;border-top:1px
     <div class="cta"><a class="btn gold" href="#pesan">Pesan untuk acara</a><a class="btn line" href="#produk">Lihat sajian</a></div>
   </div>
   <div class="art">
-    <svg viewBox="0 0 200 200" aria-hidden="true"><ellipse cx="100" cy="168" rx="82" ry="16" fill="#e2c78a"/><ellipse cx="100" cy="164" rx="76" ry="13" fill="#fff"/><path d="M100 28 L150 150 H50 Z" fill="#e2b24f"/><path d="M100 28 L128 96 L72 96 Z" fill="#f0cb73"/><circle cx="62" cy="152" r="9" fill="#c0392b"/><circle cx="82" cy="156" r="9" fill="#7aa35a"/><circle cx="118" cy="156" r="9" fill="#d9822b"/><circle cx="138" cy="152" r="9" fill="#8a5a2b"/><path d="M100 28v-12" stroke="#1d3a2c" stroke-width="3"/><path d="M100 18c10-4 16 0 18 6-8 2-14 0-18-6z" fill="#2c5440"/></svg>
+    <img src="img/tumpeng.jpg" alt="Tumpeng nasi kuning dengan lauk di atas daun pisang" width="1280" height="960">
     <div class="tag">4,9 &#9733; dari 37 ulasan Google</div>
   </div>
 </header>
@@ -159,7 +159,7 @@ footer{max-width:1120px;margin:80px auto 0;padding:30px 24px 50px;border-top:1px
   </div>
 </section>
 
-<footer><span>&copy; Dapurria, Garut</span><span>Contoh tampilan oleh Galang</span></footer>
+<footer><span>&copy; Dapurria, Garut</span><span>Contoh tampilan oleh Galang &middot; Foto tumpeng: Fhikri Latifi, CC0, Wikimedia Commons (foto ilustrasi)</span></footer>
 <a class="wa" href="https://wa.me/628112222622" target="_blank" rel="noopener">Chat WhatsApp</a>
 
 <script>
